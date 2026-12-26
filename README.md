@@ -29,7 +29,7 @@ Take a photo and learn the words in it. A vocabulary app with AI scan, flashcard
 |---|---|---|
 | **TraderMark** · [live trial](https://trader-mark.vercel.app) | Shop for personalised plaques: ordering with file upload, order tracking, bank-transfer QR payment and an admin area | Next.js, React, Supabase, Vitest |
 | **Harméa** · [code](https://github.com/minh39707/harmea-mvp) | Shop for NFC music cards with a card editor, checkout and order lookup. Team project | React, Express, MySQL, Docker |
-| **Smart Guard** · [code](https://github.com/hainam1/Code-ISD) · [live](https://code-isd-frontend.vercel.app) | Recruitment site: job listings, applications and candidate management | Next.js, Express, MySQL |
+| **Smart Guard** · [code](https://github.com/hainam1/Code-ISD) · [live](https://code-isd-frontend.vercel.app) | Recruitment site: job listings, applications and candidate management | Next.js, Express, PostgreSQL |
 | **Tea shop** · [code](https://github.com/hainam1/thai-nguyen-tea-shop) | Storefront, cart and admin pages. Team project | Express, Prisma, PostgreSQL, Vite |
 
 ## Machine learning
