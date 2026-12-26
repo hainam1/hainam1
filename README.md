@@ -17,11 +17,11 @@ Looking for an **intern or fresher developer** role in Hanoi.
 
 ## Deery Vocab
 
-Take a photo and learn the words in it. A vocabulary app with AI scan, flashcards, live games between friends, classes and chat. Built in a team of two.
+Take a photo and learn the words in it. A vocabulary app with AI scan, flashcards, live games between friends, classes and chat. Team project.
 
 [![Four screens of Deery Vocab: a scanned bowl of pho, saved words, word games and the leaderboard](assets/deery-vocab.png)](https://deeryvocab.com)
 
-**[Open the live app](https://deeryvocab.com)** · Flutter, Supabase, PostgreSQL, Cloudflare · 1,545 automated tests
+**[Open the live app](https://deeryvocab.com)** · **[Code](https://github.com/hainam1/deery-vocab)** · Flutter, Supabase, PostgreSQL, Cloudflare · 1,545 automated tests
 
 ## More projects
 
